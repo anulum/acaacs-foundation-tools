@@ -1,3 +1,13 @@
+<!--
+SPDX-License-Identifier: AGPL-3.0-or-later
+Commercial license available
+© Concepts 1996–2026 Miroslav Šotek. All rights reserved.
+© Code 2026 Miroslav Šotek. All rights reserved.
+ORCID: 0009-0009-3560-0851
+Contact: www.anulum.li | protoscience@anulum.li
+ACAACS FOUNDATION TOOLS — repository overview
+-->
+
 # ACAACS-FOUNDATION-TOOLS
 
 The own tooling layer of the agentic coordination group (Synapse, the Fleet,
@@ -16,4 +26,8 @@ agreed with the owner before anything is built.
 
 ## Licence
 
-Not decided yet.
+Dual-licensed: GNU Affero General Public License version 3 or later
+([`LICENSE`](LICENSE)), or a commercial licence from the rights holder for use
+the AGPL's terms do not suit (protoscience@anulum.li). See
+[`NOTICE.md`](NOTICE.md), which also records the reservation against text and
+data mining and machine-learning use.
